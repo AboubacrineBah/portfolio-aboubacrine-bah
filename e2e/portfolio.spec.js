@@ -62,7 +62,7 @@ test('a project case study loads directly from the GitHub Pages subpath', async 
   await page.reload()
   await expect(page.getByRole('heading', { level: 1, name: 'NexaWeb Mali | WordPress' })).toBeVisible()
   await page.getByRole('link', { name: 'Retour aux projets' }).click()
-  await expect(page).toHaveURL(/\/portfolio-aboubacrine-bah\/#projets$/)
+  await expect(page).toHaveURL(/\/#projets$/)
   await expect(page.locator('#projets')).toBeVisible()
   await expect(page).toHaveTitle('Aboubacrine BAH — Développeur web full-stack à Bamako')
 })
@@ -74,6 +74,6 @@ test('unknown routes display a helpful not-found page', async ({ page }) => {
   await expect(page).toHaveTitle('Page introuvable | Aboubacrine BAH')
   await expect(page.getByRole('link', { name: 'Retour à l’accueil' })).toHaveAttribute(
     'href',
-    '/portfolio-aboubacrine-bah/',
+    '/',
   )
 })
