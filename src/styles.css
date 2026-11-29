@@ -2400,3 +2400,13 @@ body { line-height: 1.6 }
 .project-card { padding: 14px }
 .project-card .project-visual { border-radius: 12px }
 .project-card .project-info { padding: 8px 4px 4px }
+
+/* Case study modern refresh */
+.case-study-hero-image { border-radius: 20px; overflow: hidden; box-shadow: 0 24px 60px rgba(31,42,68,.14) }
+.case-study-hero-image img { border-radius: 20px }
+.case-study-content { background: #fff; border-radius: 18px; padding: 40px; box-shadow: 0 12px 32px rgba(31,42,68,.06) }
+.case-study-detail h2 { position: relative; padding-left: 14px }
+.case-study-detail h2::before { content: ''; position: absolute; left: 0; top: 6px; width: 4px; height: 18px; background: var(--green); border-radius: 2px }
+.case-study-gallery-item { border-radius: 14px; overflow: hidden; box-shadow: 0 8px 20px rgba(31,42,68,.08) }
+.case-study-gallery-item img { transition: transform .4s ease }
+.case-study-gallery-item:hover img { transform: scale(1.04) }
