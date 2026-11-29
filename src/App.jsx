@@ -30,6 +30,25 @@ export default function App() {
     document.title = pageTitle
     document.querySelector('meta[name="description"]')
       ?.setAttribute('content', pageDescription)
+
+    const pageImage = study?.gallery?.[0]
+      ? `https://portfolio.nexawebmali.com${study.gallery[0]}`
+      : 'https://portfolio.nexawebmali.com/images/AboubacrineBah.jpg'
+    const pageUrl = `https://portfolio.nexawebmali.com${pathname}`
+
+    const setMeta = (selector, attr, value) => {
+      const el = document.querySelector(selector)
+      if (el) el.setAttribute(attr, value)
+    }
+
+    setMeta('meta[property="og:title"]', 'content', pageTitle)
+    setMeta('meta[property="og:description"]', 'content', pageDescription)
+    setMeta('meta[property="og:image"]', 'content', pageImage)
+    setMeta('meta[property="og:url"]', 'content', pageUrl)
+    setMeta('meta[name="twitter:card"]', 'content', 'summary_large_image')
+    setMeta('meta[name="twitter:title"]', 'content', pageTitle)
+    setMeta('meta[name="twitter:description"]', 'content', pageDescription)
+    setMeta('meta[name="twitter:image"]', 'content', pageImage)
   }, [pathname])
 
   return (

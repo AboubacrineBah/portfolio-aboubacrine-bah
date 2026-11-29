@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aboubacrine-bah.netlify.app/sitemap.xml
+Sitemap: https://portfolio.nexawebmali.com/sitemap.xml
