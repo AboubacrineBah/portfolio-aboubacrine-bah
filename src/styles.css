@@ -2383,3 +2383,16 @@ body { line-height: 1.6 }
 
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px }
 @media (max-width: 576px) { .form-row { grid-template-columns: 1fr } }
+
+/* Project card modern refresh */
+.project-card { background: #fff; border-radius: 18px; overflow: hidden; box-shadow: 0 10px 30px rgba(31,42,68,.08); transition: transform .3s ease, box-shadow .3s ease }
+.project-card:hover { transform: translateY(-6px); box-shadow: 0 20px 45px rgba(31,42,68,.15) }
+.project-visual { position: relative; overflow: hidden }
+.project-visual img { transition: transform .5s ease }
+.project-card:hover .project-visual img { transform: scale(1.06) }
+.project-visual::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(31,42,68,.35)); pointer-events: none }
+.project-info h3 { letter-spacing: -.02em }
+.project-tags span { background: #eef3ee; transition: background .2s }
+.project-card:hover .project-tags span { background: #e2ecdf }
+.project-arrow { transition: transform .25s, background .25s }
+.project-card:hover .project-arrow { transform: translate(2px,-2px); background: var(--green); color: #fff }
