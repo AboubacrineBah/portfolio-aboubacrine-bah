@@ -2396,3 +2396,7 @@ body { line-height: 1.6 }
 .project-card:hover .project-tags span { background: #e2ecdf }
 .project-arrow { transition: transform .25s, background .25s }
 .project-card:hover .project-arrow { transform: translate(2px,-2px); background: var(--green); color: #fff }
+
+.project-card { padding: 14px }
+.project-card .project-visual { border-radius: 12px }
+.project-card .project-info { padding: 8px 4px 4px }
