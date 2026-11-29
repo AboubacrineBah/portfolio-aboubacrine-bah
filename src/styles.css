@@ -1,14 +1,17 @@
 :root {
-    font-family: Arial, sans-serif;
-    color: #16213c;
-    background: #fff;
-    --navy: #16213c;
-    --green: #3e8e63;
-    --gold: #c99a2e;
-    --ink: #16213c;
-    --muted: #777e88;
-    --paper: #f7f8f5;
-    --serif: Georgia, Cambria, serif
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #1f2a44;
+    background: #fafaf7;
+    --navy: #1f2a44;
+    --green: #4a8f6b;
+    --gold: #c9a24b;
+    --ink: #1f2a44;
+    --muted: #6b7280;
+    --paper: #f4f6f1;
+    --serif: 'Fraunces', Georgia, serif;
+    --radius: 14px;
+    --shadow: 0 8px 24px rgba(31,42,68,.08);
+    --shadow-lg: 0 20px 48px rgba(31,42,68,.12)
 }
 
 * {
@@ -22,9 +25,10 @@ html {
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
     color: var(--ink);
-    -webkit-font-smoothing: antialiased
+    -webkit-font-smoothing: antialiased;
+    background: #fafaf7
 }
 
 a {
@@ -2337,3 +2341,45 @@ button {
         max-width: 100%
     }
 }
+/* UI/UX refresh: arrondis et ombres douces */
+.button, .project-card, .about-note, .contact-orbit, .skill-pill, .project-tags span { border-radius: var(--radius) }
+.button { box-shadow: var(--shadow) }
+.project-card { transition: transform .25s ease, box-shadow .25s ease; box-shadow: var(--shadow) }
+.project-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg) }
+.about-note { border-radius: var(--radius); box-shadow: var(--shadow) }
+.contact-inner { border-radius: 24px }
+.skill-pill { border-radius: 999px }
+.project-tags span { border-radius: 999px }
+.floating-note { border-radius: var(--radius); box-shadow: var(--shadow-lg) }
+.art-card { border-radius: var(--radius) }
+.vitrine-browser, .dash-window, .store-window { border-radius: 12px }
+
+/* Reveal on scroll */
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease }
+.reveal.is-visible { opacity: 1; transform: none }
+
+/* Micro-interactions & focus */
+a:focus-visible, button:focus-visible, .filters button:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; border-radius: 4px }
+.text-link, .inline-link { transition: color .2s, border-color .2s }
+.text-link:hover, .inline-link:hover { color: var(--green) }
+.nav-links a { transition: color .2s }
+
+/* Espacement & hierarchie */
+.section-pad { padding: 120px 0 }
+.heading-row { gap: 40px }
+body { line-height: 1.6 }
+
+
+/* Contact form */
+.contact-form { display: grid; gap: 14px; margin-top: 24px; max-width: 420px }
+.contact-form label { display: grid; gap: 6px; font-size: 11px; color: var(--ink); font-weight: 600 }
+.contact-form input, .contact-form textarea { padding: 10px 12px; border: 1px solid #dce2dd; border-radius: 10px; font: inherit; background: #fff }
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid var(--green); border-color: var(--green) }
+.contact-form button { background: var(--green); color: #fff; border: 0; padding: 12px 18px; border-radius: 10px; font-weight: 700; cursor: pointer; transition: transform .2s, background .2s }
+.contact-form button:hover { transform: translateY(-2px); background: #3a7a58 }
+.contact-form button:disabled { opacity: .6; cursor: not-allowed }
+.form-success { color: var(--green); font-size: 12px; margin: 4px 0 0 }
+.form-error { color: #c0392b; font-size: 12px; margin: 4px 0 0 }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px }
+@media (max-width: 576px) { .form-row { grid-template-columns: 1fr } }

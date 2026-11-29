@@ -31,6 +31,8 @@ function About() {
               <img
                 src={publicAssetUrl('/images/AboubacrineBah.jpg', import.meta.env.BASE_URL)}
                 alt="Portrait d’Aboubacrine BAH"
+                loading="lazy"
+                decoding="async"
               />
             </div>
             <figcaption>ABOUBACRINE BAH <span>· BAMAKO</span></figcaption>

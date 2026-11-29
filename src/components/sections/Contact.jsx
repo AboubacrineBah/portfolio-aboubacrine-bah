@@ -1,4 +1,5 @@
 import profile from '../../data/profile.json'
+import ContactForm from '../ContactForm'
 
 function Contact() {
   return <section className="contact-section" id="contact">
@@ -12,9 +13,7 @@ function Contact() {
         <h2>Et si on faisait<br /><em>équipe ?</em></h2>
         <p>Vous avez une idée, un site à faire évoluer ou simplement une question ?
           Écrivez-moi, nous prendrons le temps d’en parler.</p>
-        <a className="button button-light" href={`mailto:${profile.email}?subject=Parlons%20de%20votre%20projet`}>
-          Écrivez-moi <i className="bi bi-chat-dots" />
-        </a>
+        <ContactForm />
       </div>
       <div className="contact-side">
         <span className="contact-star">✳</span>

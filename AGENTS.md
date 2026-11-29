@@ -8,7 +8,7 @@ Ce document définit le contexte technique, les conventions de code et les règl
   - **Build Tool** : Vite
   - **Frontend** : React.js (Composants fonctionnels, Hooks)
   - **Styling** : Bootstrap CSS (approche *mobile-first*)
-  - **Animations** : Framer Motion
+  - **Animations** : CSS (transitions/animations natives)
   - **Données** : Fichiers JSON locaux (`/src/data`)
   - **Versionnement & Hébergement** : Git / GitHub + Netlify (CI/CD continu & Netlify Forms)
 

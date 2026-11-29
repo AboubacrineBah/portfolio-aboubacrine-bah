@@ -13,3 +13,20 @@ createRoot(document.getElementById('root')).render(
     </BrowserRouter>
   </React.StrictMode>,
 )
+
+if (typeof window !== 'undefined' && 'IntersectionObserver' in window) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible')
+        observer.unobserve(entry.target)
+      }
+    })
+  }, { threshold: 0.12 })
+  window.addEventListener('load', () => {
+    document.querySelectorAll('section, .project-card, .process-grid article').forEach((el) => {
+      el.classList.add('reveal')
+      observer.observe(el)
+    })
+  })
+}

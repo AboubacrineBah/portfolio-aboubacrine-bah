@@ -38,7 +38,7 @@ export default function CaseStudy() {
 
                 {project?.image ? (
                     <figure className="case-study-hero-image">
-                        <img src={publicAssetUrl(project.image, import.meta.env.BASE_URL)} alt={`Capture d’écran du projet ${study.projectName}`} />
+                        <img src={publicAssetUrl(project.image, import.meta.env.BASE_URL)} alt={`Capture d’écran du projet ${study.projectName}`} loading="lazy" decoding="async" />
                     </figure>
                 ) : status === 'error' ? (
                     <p className="case-study-image-status" role="status">
