@@ -31,7 +31,9 @@ test('each case study matches exactly one portfolio project', () => {
     assert.ok(study.contextAndNeed)
     assert.ok(study.contribution)
     assert.ok(Array.isArray(study.tags) && study.tags.length > 0)
-    assert.ok(study.verifiableResult)
+    assert.ok(study.verifiableResult || study.performanceTargets)
+    assert.ok(study.performanceTargets)
+    assert.ok(study.visualsAndPermissions)
     assert.ok(Array.isArray(study.gallery) && study.gallery.length > 0)
     assert.ok(
       study.gallery.every((image) =>

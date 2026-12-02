@@ -14,7 +14,7 @@ function ContactForm() {
     const form = e.target
     setStatus('sending')
     try {
-      await fetch('/', {
+      const response = await fetch('/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: encode({
@@ -24,6 +24,8 @@ function ContactForm() {
           message: form.message.value,
         }),
       })
+      if (!response.ok) throw new Error(`Contact form request failed with status ${response.status}`)
+
       setStatus('success')
       form.reset()
     } catch {
@@ -51,8 +53,8 @@ function ContactForm() {
       <button type="submit" disabled={status === 'sending'}>
         {status === 'sending' ? 'Envoi…' : 'Envoyer'}
       </button>
-      {status === 'success' && <p className="form-success">Message envoyé, merci !</p>}
-      {status === 'error' && <p className="form-error">Erreur réseau, réessayez.</p>}
+      {status === 'success' && <p className="form-success" aria-live="polite">Message envoyé, merci !</p>}
+      {status === 'error' && <p className="form-error" role="alert">Erreur lors de l’envoi, réessayez.</p>}
     </form>
   )
 }

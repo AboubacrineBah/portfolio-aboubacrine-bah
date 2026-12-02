@@ -10,45 +10,31 @@ import Contact from './components/sections/Contact'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import CaseStudy from './pages/caseStudy'
 import caseStudies from './data/caseStudies.json'
+import getPageMetadata from './utils/pageMetadata'
 
 export default function App() {
   const { pathname } = useLocation()
 
   useEffect(() => {
-    const study = caseStudies.find((item) => pathname === `/projets/${item.projectId}`)
-    const isHome = pathname === '/'
-    const pageTitle = study
-      ? `${study.projectName} — Étude de cas | Aboubacrine BAH`
-      : isHome
-        ? 'Aboubacrine BAH — Développeur web full-stack à Bamako'
-        : 'Page introuvable | Aboubacrine BAH'
-    const pageDescription = study?.description
-      ?? (isHome
-        ? 'Portfolio d’Aboubacrine BAH, développeur web basé à Bamako. Sites web, interfaces et solutions numériques utiles.'
-        : 'Cette page est introuvable. Retrouvez le portfolio et les projets d’Aboubacrine BAH.')
-
-    document.title = pageTitle
-    document.querySelector('meta[name="description"]')
-      ?.setAttribute('content', pageDescription)
-
-    const pageImage = study?.gallery?.[0]
-      ? `https://portfolio.nexawebmali.com${study.gallery[0]}`
-      : 'https://portfolio.nexawebmali.com/images/AboubacrineBah.jpg'
-    const pageUrl = `https://portfolio.nexawebmali.com${pathname}`
+    const metadata = getPageMetadata(pathname, caseStudies)
+    document.title = metadata.title
 
     const setMeta = (selector, attr, value) => {
       const el = document.querySelector(selector)
       if (el) el.setAttribute(attr, value)
     }
 
-    setMeta('meta[property="og:title"]', 'content', pageTitle)
-    setMeta('meta[property="og:description"]', 'content', pageDescription)
-    setMeta('meta[property="og:image"]', 'content', pageImage)
-    setMeta('meta[property="og:url"]', 'content', pageUrl)
+    setMeta('meta[name="description"]', 'content', metadata.description)
+    setMeta('link[rel="canonical"]', 'href', metadata.url)
+    setMeta('meta[property="og:type"]', 'content', metadata.type)
+    setMeta('meta[property="og:title"]', 'content', metadata.title)
+    setMeta('meta[property="og:description"]', 'content', metadata.description)
+    setMeta('meta[property="og:image"]', 'content', metadata.image)
+    setMeta('meta[property="og:url"]', 'content', metadata.url)
     setMeta('meta[name="twitter:card"]', 'content', 'summary_large_image')
-    setMeta('meta[name="twitter:title"]', 'content', pageTitle)
-    setMeta('meta[name="twitter:description"]', 'content', pageDescription)
-    setMeta('meta[name="twitter:image"]', 'content', pageImage)
+    setMeta('meta[name="twitter:title"]', 'content', metadata.title)
+    setMeta('meta[name="twitter:description"]', 'content', metadata.description)
+    setMeta('meta[name="twitter:image"]', 'content', metadata.image)
   }, [pathname])
 
   return (

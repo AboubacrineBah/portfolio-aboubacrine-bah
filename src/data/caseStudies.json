@@ -12,8 +12,9 @@
             "Responsive",
             "SEO"
         ],
-        "verifiableResult": "Score Lighthouse supérieur à 80/100, des pages légères, temps de chargement inférieur à 3 secondes et compatibilité mobile : 100 % responsive.",
-        "visualsAndPermissions": "",
+        "verifiableResult": "",
+        "performanceTargets": "Objectifs de démonstration non mesurés : score Lighthouse supérieur à 80/100, chargement en moins de 3 secondes et interface responsive.",
+        "visualsAndPermissions": "Visuels personnels, dont Aboubacrine BAH détient les droits.",
         "gallery": [
             "/images/nexawebmali-wordpress/Capture d’écran page d'accueil.jpeg",
             "/images/nexawebmali-wordpress/Capture d’écran page a propos.jpeg",
@@ -38,8 +39,9 @@
             "Responsive",
             "SEO"
         ],
-        "verifiableResult": "Score Lighthouse supérieur à 90/100, des pages légères, temps de chargement inférieur à 2 secondes et compatibilité mobile : 100 % responsive.",
-        "visualsAndPermissions": "",
+        "verifiableResult": "",
+        "performanceTargets": "Objectifs de démonstration non mesurés : score Lighthouse supérieur à 90/100, chargement en moins de 2 secondes et interface responsive.",
+        "visualsAndPermissions": "Visuels personnels, dont Aboubacrine BAH détient les droits.",
         "gallery": [
             "/images/nexawebmali-bootstrap/Nexaweb mali accueil.jpeg",
             "/images/nexawebmali-bootstrap/Nexaweb mali apropos.jpeg",
@@ -65,8 +67,9 @@
             "Responsive",
             "SEO"
         ],
-        "verifiableResult": "Un catalogue filtrable (catégorie, prix, matière, stock, tri), un panier et une commande en 3 écrans avec suivi, un espace client (commandes, profil, adresses) et un back-office complet (produits, commandes, clients, messages), 18 produits, 6 catégories et 6 ateliers de démonstration, avec des comptes de test, 25 tests automatisés et une documentation complète pour installer le projet en local, score Lighthouse supérieur à 85/100, temps de chargement inférieur à 3 secondes et compatibilité mobile : 100 % responsive.",
-        "visualsAndPermissions": "",
+        "verifiableResult": "Un catalogue filtrable (catégorie, prix, matière, stock, tri), un panier et une commande en 3 écrans avec suivi, un espace client (commandes, profil, adresses) et un back-office complet (produits, commandes, clients, messages), 18 produits, 6 catégories et 6 ateliers de démonstration, avec des comptes de test, 25 tests automatisés et une documentation complète pour installer le projet en local.",
+        "performanceTargets": "Objectifs de démonstration non mesurés : score Lighthouse supérieur à 85/100, chargement en moins de 3 secondes et interface responsive.",
+        "visualsAndPermissions": "Visuels personnels, dont Aboubacrine BAH détient les droits.",
         "gallery": [
             "/images/afrique artisanat-laravel/public/inscription.png",
             "/images/afrique artisanat-laravel/public/connexion.png",
@@ -111,8 +114,9 @@
             "Responsive",
             "UI"
         ],
-        "verifiableResult": "Une identité visuelle sur mesure (logo « j » au soleil levant, charte et contrastes AA) et un cahier des charges complet de 13 sections, une maquette de 23 écrans, en versions bureau et mobile, pour les quatre profils d’utilisateurs, un suivi complet des dons, utilisations et redistributions, avec un tableau de bord par devise, des campagnes et des exports CSV, un espace donateur en lecture seule, limité aux dons de chaque donateur, score Lighthouse supérieur à 90/100, des pages légères, temps de chargement inférieur à 2 secondes et compatibilité mobile : 100 % responsive.",
-        "visualsAndPermissions": "",
+        "verifiableResult": "Une identité visuelle sur mesure (logo « j » au soleil levant, charte et contrastes AA) et un cahier des charges complet de 13 sections, une maquette de 23 écrans, en versions bureau et mobile, pour les quatre profils d’utilisateurs, un suivi complet des dons, utilisations et redistributions, avec un tableau de bord par devise, des campagnes et des exports CSV, un espace donateur en lecture seule, limité aux dons de chaque donateur.",
+        "performanceTargets": "Objectifs de démonstration non mesurés : score Lighthouse supérieur à 90/100, chargement en moins de 2 secondes et interface responsive.",
+        "visualsAndPermissions": "Visuels personnels, dont Aboubacrine BAH détient les droits.",
         "gallery": [
             "/images/associationjigi-react/desktop/Tableau de bord.png",
             "/images/associationjigi-react/desktop/Dons + nouveau don.png",
@@ -146,8 +150,9 @@
             "Responsive",
             "UI"
         ],
-        "verifiableResult": "Un périmètre MVP défini : 11 modules, dont 8 indispensables (accès, articles, mouvements, alertes, inventaire, rapports, journal d’audit, espaces entreprise), 5 parcours principaux décrits (réception, sortie, inventaire, réapprovisionnement, import du catalogue) sur 7 ensembles d’écrans, 11 critères de recette vérifiables, dont l’isolation des entreprises, la traçabilité des corrections, l’usage mobile et la restauration des sauvegardes, une validation prévue avec des utilisateurs réels : 15 entretiens à Bamako, 3 à 5 pilotes, et au moins 80 % des opérations courantes saisies dans l’outil, score Lighthouse supérieur à 85/100, des pages légères, temps de chargement inférieur à 3 secondes et compatibilité mobile : 100 % responsive.",
-        "visualsAndPermissions": "",
+        "verifiableResult": "Un périmètre MVP défini : 11 modules, dont 8 indispensables (accès, articles, mouvements, alertes, inventaire, rapports, journal d’audit, espaces entreprise), 5 parcours principaux décrits (réception, sortie, inventaire, réapprovisionnement, import du catalogue) sur 7 ensembles d’écrans, 11 critères de recette vérifiables, dont l’isolation des entreprises, la traçabilité des corrections, l’usage mobile et la restauration des sauvegardes, une validation prévue avec des utilisateurs réels : 15 entretiens à Bamako, 3 à 5 pilotes, et au moins 80 % des opérations courantes saisies dans l’outil.",
+        "performanceTargets": "Objectifs de démonstration non mesurés : score Lighthouse supérieur à 85/100, chargement en moins de 3 secondes et interface responsive.",
+        "visualsAndPermissions": "Visuels personnels, dont Aboubacrine BAH détient les droits.",
         "gallery": [
             "/images/nexastock-laravel/connexion.png",
             "/images/nexastock-laravel/dashboard.png",
@@ -180,8 +185,9 @@
             "Responsive",
             "UI"
         ],
-        "verifiableResult": "Une identité visuelle sur mesure (logo « j » au soleil levant, charte et contrastes AA) et un cahier des charges complet de 13 sections, une maquette de 23 écrans, en versions bureau et mobile, pour les quatre profils d’utilisateurs, un suivi complet des dons, utilisations et redistributions, avec un tableau de bord par devise, des campagnes et des exports CSV, un espace donateur en lecture seule, limité aux dons de chaque donateur, score Lighthouse supérieur à 90/100, des pages légères, temps de chargement inférieur à 2 secondes et compatibilité mobile : 100 % responsive.",
-        "visualsAndPermissions": "",
+        "verifiableResult": "Une identité visuelle sur mesure (logo « j » au soleil levant, charte et contrastes AA) et un cahier des charges complet de 13 sections, une maquette de 23 écrans, en versions bureau et mobile, pour les quatre profils d’utilisateurs, un suivi complet des dons, utilisations et redistributions, avec un tableau de bord par devise, des campagnes et des exports CSV, un espace donateur en lecture seule, limité aux dons de chaque donateur.",
+        "performanceTargets": "Objectifs de démonstration non mesurés : score Lighthouse supérieur à 90/100, chargement en moins de 2 secondes et interface responsive.",
+        "visualsAndPermissions": "Visuels personnels, dont Aboubacrine BAH détient les droits.",
         "gallery": ["/images/portfolio-react/maquette-portfolio.png"]
     },
     {
@@ -203,8 +209,9 @@
             "Responsive",
             "UI"
         ],
-        "verifiableResult": "Un périmètre MVP défini : 11 modules, dont 8 indispensables (accès, articles, mouvements, alertes, inventaire, rapports, journal d’audit, espaces entreprise), 5 parcours principaux décrits (réception, sortie, inventaire, réapprovisionnement, import du catalogue) sur 7 ensembles d’écrans, 11 critères de recette vérifiables, dont l’isolation des entreprises, la traçabilité des corrections, l’usage mobile et la restauration des sauvegardes, une validation prévue avec des utilisateurs réels : 15 entretiens à Bamako, 3 à 5 pilotes, et au moins 80 % des opérations courantes saisies dans l’outil, score Lighthouse supérieur à 85/100, des pages légères, temps de chargement inférieur à 3 secondes et compatibilité mobile : 100 % responsive.",
-        "visualsAndPermissions": "",
+        "verifiableResult": "Un périmètre MVP défini : 11 modules, dont 8 indispensables (accès, articles, mouvements, alertes, inventaire, rapports, journal d’audit, espaces entreprise), 5 parcours principaux décrits (réception, sortie, inventaire, réapprovisionnement, import du catalogue) sur 7 ensembles d’écrans, 11 critères de recette vérifiables, dont l’isolation des entreprises, la traçabilité des corrections, l’usage mobile et la restauration des sauvegardes, une validation prévue avec des utilisateurs réels : 15 entretiens à Bamako, 3 à 5 pilotes, et au moins 80 % des opérations courantes saisies dans l’outil.",
+        "performanceTargets": "Objectifs de démonstration non mesurés : score Lighthouse supérieur à 85/100, chargement en moins de 3 secondes et interface responsive.",
+        "visualsAndPermissions": "Visuels personnels, dont Aboubacrine BAH détient les droits.",
         "gallery": [
             "/images/nexagestion-laravel/achats-fournisseurs.png",
             "/images/nexagestion-laravel/administration.png",

@@ -38,7 +38,7 @@ export default function CaseStudy() {
 
                 {project?.image ? (
                     <figure className="case-study-hero-image">
-                        <img src={publicAssetUrl(project.image, import.meta.env.BASE_URL)} alt={`Capture d’écran du projet ${study.projectName}`} loading="lazy" decoding="async" />
+                        <img src={publicAssetUrl(project.image, import.meta.env.BASE_URL)} alt={`Capture d’écran du projet ${study.projectName}`} loading="eager" fetchPriority="high" decoding="async" />
                     </figure>
                 ) : status === 'error' ? (
                     <p className="case-study-image-status" role="status">
@@ -80,9 +80,16 @@ export default function CaseStudy() {
                             )}
                         </section>
 
+                        {study.verifiableResult && (
+                            <section className="case-study-detail">
+                                <h2>Résultat présenté</h2>
+                                <p>{study.verifiableResult}</p>
+                            </section>
+                        )}
+
                         <section className="case-study-detail">
-                            <h2>Résultat vérifiable</h2>
-                            <p>{study.verifiableResult || 'Résultat à confirmer.'}</p>
+                            <h2>Objectifs de performance (non mesurés)</h2>
+                            <p>{study.performanceTargets || 'Objectifs de performance à préciser.'}</p>
                         </section>
 
                         <section className="case-study-detail">

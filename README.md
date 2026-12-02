@@ -56,11 +56,17 @@ Pour prévisualiser la version compilée :
 npm run preview
 ```
 
+## Optimisation des images
+
+Les originaux restent dans `public/images` et leurs variantes WebP sont servies par l’application. Toute nouvelle image PNG ou JPEG référencée dans les données du portfolio doit avoir sa variante `.webp` au même emplacement ; les tests vérifient leur présence. Le build retire les originaux de `dist` lorsqu’une variante WebP existe.
+
 ## Déploiement
 
-Le workflow GitHub Actions situé dans `.github/workflows/deploy.yml` vérifie les changements lors des pull requests et des envois sur `main`. Après réussite des vérifications, il publie le site sur GitHub Pages, prépare une page de repli pour que les liens directs vers les études de cas fonctionnent, puis contrôle que le site répond.
+Netlify est l’unique plateforme de publication. Connectez le dépôt GitHub au site Netlify et configurez la branche de production sur `main`. Le fichier `netlify.toml` définit la commande `npm run build`, le dossier `dist` et le repli des routes vers l’application.
 
-Dans les paramètres du dépôt GitHub, la source de publication Pages doit être configurée sur **GitHub Actions**.
+Le workflow `.github/workflows/ci.yml` vérifie le lint, les tests, les dépendances, le build et l’interface, sans publier le site. Netlify déclenche les déploiements à partir de son intégration Git.
+
+Le formulaire utilise Netlify Forms. Après le premier déploiement, vérifiez dans le tableau de bord Netlify qu’il est détecté et que les soumissions sont reçues.
 
 ## Structure du projet
 
