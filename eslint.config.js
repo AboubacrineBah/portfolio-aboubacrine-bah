@@ -1,17 +1,17 @@
-import js from '@eslint/js'
-import globals from 'globals'
-import reactHooks from 'eslint-plugin-react-hooks'
-import react from 'eslint-plugin-react'
+import js from "@eslint/js";
+import globals from "globals";
+import reactHooks from "eslint-plugin-react-hooks";
+import react from "eslint-plugin-react";
 
 export default [
   {
-    ignores: ['dist/**'],
+    ignores: ["dist/**"],
   },
   {
-    files: ['**/*.{js,jsx}'],
+    files: ["**/*.{js,jsx}"],
     languageOptions: {
-      ecmaVersion: 'latest',
-      sourceType: 'module',
+      ecmaVersion: "latest",
+      sourceType: "module",
       globals: globals.browser,
       parserOptions: {
         ecmaFeatures: { jsx: true },
@@ -19,12 +19,12 @@ export default [
     },
     plugins: {
       react,
-      'react-hooks': reactHooks,
+      "react-hooks": reactHooks,
     },
     rules: {
       ...js.configs.recommended.rules,
       ...reactHooks.configs.flat.recommended.rules,
-      'react/jsx-uses-vars': 'error',
+      "react/jsx-uses-vars": "error",
     },
   },
-]
+];

@@ -1,3 +1,3 @@
 export default function Arrow({ diagonal = false }) {
-  return <span aria-hidden="true">{diagonal ? '↗' : '→'}</span>
+  return <span aria-hidden="true">{diagonal ? "↗" : "→"}</span>;
 }

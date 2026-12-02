@@ -4,12 +4,7 @@
     "title": "NexaWeb Mali | WordPress",
     "category": "Site web",
     "description": "Site business avec menu et demande de devis pour création de site web.",
-    "tags": [
-      "WordPress",
-      "PHP",
-      "Responsive",
-      "SEO"
-    ],
+    "tags": ["WordPress", "PHP", "Responsive", "SEO"],
     "tone": "sage",
     "visual": "vitrine",
     "image": "/images/page d'accueil section hero wordpress.png"
@@ -19,14 +14,7 @@
     "title": "NexaWeb Mali | Bootstrap",
     "category": "Site web",
     "description": "Site vitrine avec menu et demande de devis de service.",
-    "tags": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Bootstrap",
-      "Responsive",
-      "SEO"
-    ],
+    "tags": ["HTML", "CSS", "JavaScript", "Bootstrap", "Responsive", "SEO"],
     "tone": "sage",
     "visual": "vitrine",
     "image": "/images/page d'accueil section hero bootstrap.jpeg"
@@ -96,12 +84,7 @@
     "title": "Portfolio Aboubacrine Bah | React",
     "category": "Interface web",
     "description": "Le portfolio présente Aboubacrine BAH, développeur web à Bamako et fondateur de NexaWeb Mali.",
-    "tags": [
-      "React",
-      "JavaScript",
-      "Bootstrap",
-      "Vite"
-    ],
+    "tags": ["React", "JavaScript", "Bootstrap", "Vite"],
     "tone": "blue",
     "visual": "dashboard",
     "image": "/images/portfolio-react/maquette-portfolio.png"
